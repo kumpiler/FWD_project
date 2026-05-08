@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SAU Connect</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+<div class="left-panel">
+<h1>SAU Connect 🌸</h1>
+<p>
+Connect, collaborate and build amazing student projects.
+</p>
+</div>
+
+<div class="right-panel">
+
+<div class="form-box">
+
+<h2 id="formTitle">Login</h2>
+
+<div id="loginForm">
+
+<input type="email" id="loginEmail" placeholder="Email">
+
+<input type="password" id="loginPassword" placeholder="Password">
+
+<p class="error" id="loginError"></p>
+
+<button onclick="login()">Login</button>
+
+<button class="guest-btn" onclick="guestLogin()">
+Continue as Guest
+</button>
+
+<div class="links">
+<p onclick="forgotPassword()">Forgot Password?</p>
+<p onclick="toggleForm()">Create New Account</p>
+</div>
+
+</div>
+
+<div id="signupForm" class="hidden">
+
+<input type="text" id="signupName" placeholder="Full Name">
+
+<input type="email" id="signupEmail" placeholder="Email">
+
+<input type="password" id="signupPassword" placeholder="Password">
+
+<p class="error" id="signupError"></p>
+
+<button onclick="signup()">Sign Up</button>
+
+<div class="links">
+<p onclick="toggleForm()">Already have an account?</p>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="js/auth.js"></script>
+
+</body>
+</html>

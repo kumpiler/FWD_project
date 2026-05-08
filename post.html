@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Post</title>
+
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+
+<div class="main">
+
+  <h1>Create Project Vacancy</h1>
+
+  <div class="post" style="max-width:600px;">
+
+    <input type="text" id="title" placeholder="Project Title">
+
+    <br><br>
+
+    <textarea id="description" placeholder="Description" style="width:100%;padding:15px;border-radius:10px;height:120px;"></textarea>
+
+    <br><br>
+
+    <input type="text" id="skills" placeholder="Required Skills">
+
+    <button onclick="createPost()">
+      Post Vacancy
+    </button>
+
+  </div>
+
+</div>
+
+<script src="js/posts.js"></script>
+
+</body>
+</html>

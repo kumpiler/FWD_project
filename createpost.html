@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+  content="width=device-width, initial-scale=1.0">
+
+  <title>Create Opportunity</title>
+
+  <link rel="stylesheet"
+  href="css/createpost.css">
+
+</head>
+
+<body>
+
+  <!-- SIDEBAR -->
+
+  <div class="sidebar">
+
+    <h2>SAU Connect</h2>
+
+    <a href="dashboard.html">
+      🏠 Home
+    </a>
+
+    <a href="profile.html">
+      👤 Profile
+    </a>
+
+    <a href="createpost.html">
+      ➕ Create Post
+    </a>
+
+    <a href="index.html">
+      🚪 Logout
+    </a>
+
+  </div>
+
+  <!-- MAIN -->
+
+  <div class="main">
+
+    <div class="create-card">
+
+      <h1>Create Opportunity 🌸</h1>
+
+      <p>
+        Post project vacancies and
+        find teammates from SAU.
+      </p>
+
+      <!-- TITLE -->
+
+      <input
+        type="text"
+        id="title"
+        placeholder="Project Title"
+      >
+
+      <!-- DESCRIPTION -->
+
+      <textarea
+        id="description"
+        placeholder="Project Description"
+      ></textarea>
+
+      <!-- SKILLS -->
+
+      <input
+        type="text"
+        id="skills"
+        placeholder="Required Skills"
+      >
+
+      <!-- TEAM SIZE -->
+
+      <input
+        type="number"
+        id="teamSize"
+        placeholder="Team Size"
+      >
+
+      <!-- BUTTON -->
+
+      <button onclick="createPost()">
+
+        Post Opportunity
+
+      </button>
+
+    </div>
+
+  </div>
+
+  <script src="js/posts.js"></script>
+
+</body>
+</html>
